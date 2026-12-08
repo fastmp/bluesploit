@@ -1,2 +1,2 @@
-# bluesploit-autoloader
-it is what it is
+# bluesploit
+hi, good script 5/4
